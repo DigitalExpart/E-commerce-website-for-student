@@ -50,9 +50,73 @@ onclick="menutoggle()">
     <div class="col-2">
         <img src="images/young-woman-wearing-sunglasses-standing-against-gray-background_1048944-9574586.jpg.avif" alt="">
  </div>
+    </div>
+    </div>
 </div>
+
+<div class="top-sales-section">
+    <div class="small-container">
+        <h2 class="title">top sales</h2>
+        <div class="row">
+            <div class="col-4" data-product-id="saint-lauren-bag">
+                <img src="images/bag1.jpg">
+                <h4> Saint Lauren bag</h4>
+                <div class="ratings">
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                </div>
+                <p><span style="text-decoration: line-through; color: #999; margin-right: 10px;">£2,500</span><span style="color: #ff69b4; font-weight: 600;">£2,000</span></p>
+                <button class="btn" onclick="addToCart('saint-lauren-bag', 'One Size', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
+            </div>
+
+            <div class="col-4" data-product-id="ysl-heels">
+                <img src="images/ysl1.jpg">
+                <h4> YSL Heels</h4>
+                <div class="ratings">
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                </div>
+                <p><span style="text-decoration: line-through; color: #999; margin-right: 10px;">£1,800</span><span style="color: #ff69b4; font-weight: 600;">£1,500</span></p>
+                <button class="btn" onclick="addToCart('ysl-heels', 'Medium', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
+            </div>
+
+            <div class="col-4" data-product-id="dior-dress">
+                <img src="images/diordress1.webp">
+                <h4> Dior red dress</h4>
+                <div class="ratings">
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                </div>
+                <p><span style="text-decoration: line-through; color: #999; margin-right: 10px;">£500</span><span style="color: #ff69b4; font-weight: 600;">£400</span></p>
+                <button class="btn" onclick="addToCart('dior-dress', 'Medium', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
+            </div>
+
+            <div class="col-4" data-product-id="osprey-scarf">
+                <img src="images/scarf1.jpg.avif">
+                <h4> Osprey London scarf</h4>
+                <div class="ratings">
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                <i class="fa fa-star" ></i>
+                </div>
+                <p><span style="text-decoration: line-through; color: #999; margin-right: 10px;">£250</span><span style="color: #ff69b4; font-weight: 600;">£200</span></p>
+                <button class="btn" onclick="addToCart('osprey-scarf', 'One Size', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
+            </div>
+        </div>
     </div>
-    </div>
+</div>
+
 <div class="categories">
     <div class="small-container">
         <div class="row">
@@ -214,9 +278,9 @@ onclick="menutoggle()">
     </div>
 </div>
 
-        <h2 class="title">latest products</h2>
-
-        <div class="row">
+<div class="small-container">
+    <h2 class="title">latest products</h2>
+    <div class="row">
         <div class="col-4" data-product-id="royal-blue-dress">
             <img src="images/bluedress1.jpg.webp">
             <h4> Royal Blue dress</h4>
@@ -231,7 +295,7 @@ onclick="menutoggle()">
             <button class="btn" onclick="addToCart('royal-blue-dress', 'Medium', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
         </div>
 
-<div class="col-4" data-product-id="celine-blouse">
+        <div class="col-4" data-product-id="celine-blouse">
             <img src="images/whiteblouse1.tif.avif">
             <h4> Celine White blouse</h4>
             <div class="ratings">
@@ -274,7 +338,7 @@ onclick="menutoggle()">
         </div>
     </div>
 
-<div class="row">
+    <div class="row">
         <div class="col-4" data-product-id="white-tee">
             <img src="images/whiteshirt1.jxl">
             <h4> Basic White tee</h4>
@@ -289,7 +353,7 @@ onclick="menutoggle()">
             <button class="btn" onclick="addToCart('white-tee', 'Medium', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
         </div>
 
-<div class="col-4" data-product-id="nike-hoodie">
+        <div class="col-4" data-product-id="nike-hoodie">
             <img src="images/nikegreyhoodie.jpeg">
             <h4> Nike Black hoodies</h4>
             <div class="ratings">
@@ -330,6 +394,7 @@ onclick="menutoggle()">
             <p>£30</p>
             <button class="btn" onclick="addToCart('nike-hoodie', 'Medium', 1); event.stopPropagation();" style="margin-top: 10px; padding: 8px 20px; font-size: 14px;">Add to Cart</button>
         </div>
+    </div>
 </div>
 
 <footer class="footer">
