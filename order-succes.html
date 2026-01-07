@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+    <title>Order Confirmed - Shoply</title>
+    <style>
+        .success-page {
+            padding: 100px 0;
+            text-align: center;
+            background: radial-gradient(#fff, #c095a0);
+            min-height: 60vh;
+        }
+        .success-container {
+            max-width: 600px;
+            margin: auto;
+            padding: 40px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        .success-icon {
+            font-size: 80px;
+            color: #4CAF50;
+            margin-bottom: 20px;
+        }
+        .success-container h1 {
+            color: #0d0200;
+            margin-bottom: 20px;
+        }
+        .success-container p {
+            color: #555;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        .order-id {
+            font-size: 20px;
+            font-weight: bold;
+            color: #0d0200;
+            margin: 20px 0;
+        }
+        .btn-group {
+            margin-top: 30px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>SHOPLY</h1>
+                </a>
+            </div>
+            <nav>
+                <ul id="MenuItems"> 
+                    <li><a href="index.html">home</a></li>
+                    <li><a href="products.html">products</a></li>
+                    <li><a href="">about</a></li>
+                    <li><a href="">contact</a></li>
+                    <li><a href="login.html">account</a></li>
+                </ul>
+            </nav>
+            <a href="cart.html" style="position: relative; display: inline-block;">
+                <img src="images/basket-shopping-solid-full.svg" width="30px" height="30px">
+                <span id="cart-badge" style="display: none; position: absolute; top: -8px; right: -8px; background: #ff69b4; color: white; border-radius: 50%; width: 20px; height: 20px; font-size: 12px; display: flex; align-items: center; justify-content: center;"></span>
+            </a>
+            <img src="images/menu.svg" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>
+
+    <div class="success-page">
+        <div class="success-container">
+            <div class="success-icon">
+                <i class="fa fa-check-circle"></i>
+            </div>
+            <h1>Order Confirmed!</h1>
+            <p>Thank you for your purchase. Your order has been received and is being processed.</p>
+            <div class="order-id" id="order-id"></div>
+            <p>You will receive an email confirmation shortly with your order details.</p>
+            <p>Estimated delivery: 3-5 business days</p>
+            <div class="btn-group">
+                <a href="index.html" class="btn">Continue Shopping</a>
+                <a href="products.html" class="btn" style="background: #565656;">View Products</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3>Shoply</h3>
+                <p>women's fashion.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="account.html">My Account</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                  
+                </ul>
+            </div>
+            <div class="footer-col">
+                
+            </div>
+        </div>
+        <div class="footer-bottom">
+           
+    </footer>
+
+    <script src="script.js"></script>
+   
+    </script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCartBadge();
+            
+            // Get order ID from URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const orderId = urlParams.get('orderId');
+            
+            if (orderId) {
+                document.getElementById('order-id').textContent = 'Order ID: ' + orderId;
+            }
+        });
+    </script>
+</body>
+</html>
